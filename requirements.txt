@@ -1,0 +1,18 @@
+# 跌倒检测系统 · 服务端依赖（Python 3.10+，64 位）
+#
+# 安装：
+#   python -m venv .venv
+#   .\.venv\Scripts\activate
+#   pip install -r requirements.txt
+#
+# 说明：
+# - qrcode[pil]：网页「扫码看监控」要用（生成二维码图片）
+# - paho-mqtt：mqtt_bridge.py 订阅消息总线
+# - requests：桥接把事件 POST 给 Flask 后端
+# - pyserial：tools/ 里读串口的自检脚本用，纯部署不装也行
+flask>=3.0
+werkzeug>=3.0
+qrcode[pil]>=7.4
+paho-mqtt>=1.6
+requests>=2.28
+pyserial>=3.5

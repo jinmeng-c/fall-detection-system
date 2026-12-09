@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 运行时数据库与临时文件
+*.db
+*.db-journal
+events.db
+_hb.txt
+_notify_test.txt
+*.bak
+*.log
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

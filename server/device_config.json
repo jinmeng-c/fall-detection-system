@@ -1,0 +1,16 @@
+{
+  "address": "福建信息职业技术学院 测试楼302",
+  "contacts": [
+    {
+      "name": "曹佳敏",
+      "phone": "13800138000",
+      "email": "user@example.com",
+      "wechat_key": ""
+    }
+  ],
+  "login_user": "admin",
+  "login_pass": "",
+  "secret_key": "",
+  "api_key": "",
+  "register_code": ""
+}
